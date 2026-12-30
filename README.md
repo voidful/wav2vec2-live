@@ -4,6 +4,8 @@ Use any wav2vec model with a microphone.
 
 ![demo gif](./docs/wav2veclive.gif)
 
+Use the bundled [test recording](test.wav) to compare the [PyTorch path](wav2vec2_inference.py) and [ONNX path](wav2vec2_onnx_inference.py) with the same model. Once the transcripts agree, compare [live transcription](live_asr.py) with the [voice activity variant](live_vad_asr.py). [Dependencies](requirements.txt)
+
 ## Setup
 
 I recommend to install this project in a virtual environment.
